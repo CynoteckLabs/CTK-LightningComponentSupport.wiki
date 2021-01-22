@@ -29,7 +29,7 @@
 
 - Switch to Lightning Experience if User is in classic.
 - From Setup, search for Lightning app builder, please see below image:-
-
+!["Lightning App Builder"](https://github.com/CynoteckLabs/CTK-LightningComponentSupport/blob/main/CTKDynamicRelatedList/screenshot%20LightningAppBuilder.png)
 
 - Click on **Lightning App Builder**, a popup will appear. Please select option **Record Page** as shown in below image:
 
@@ -104,7 +104,7 @@ parentId =&#39;[id]&#39;
 
 accountId =&#39;[id]&#39;and isclosed = false
 
-![](RackMultipart20210122-4-jppo42_html_944a90451843279d.png)
+![Render Component](https://github.com/CynoteckLabs/CTK-LightningComponentSupport/blob/main/CTKDynamicRelatedList/screenshot%20visual.png)
 
 ##
 
