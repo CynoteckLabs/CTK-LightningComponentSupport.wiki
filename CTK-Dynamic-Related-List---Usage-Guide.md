@@ -33,7 +33,7 @@
 
 - Click on **Lightning App Builder**, a popup will appear. Please select option **Record Page** as shown in below image:
 
-- Click **Next** _button, a new popup screen will appear, and you will be asked to fill:
+- Click **Next** button, a new popup screen will appear, and you will be asked to fill:
   - _Label_: This will be label of lightning page created for e.g. Account Page
   - _Object_: Search and select desired Object from lookup. If User want to add our component to Account record, then select Account.
 - Click **Next** button
@@ -90,19 +90,19 @@ Component can be used with any standard or custom object using Lightning App Bui
 
 **Solution:** Use DynamicRelatedList component to display records of Opportunity and set Filter condition as
 
-accountId =&#39;[id]&#39;or accountId =&#39;[parentid]&#39;oraccount.parentid=&#39;[id]&#39;oraccount.parentid=&#39;[parentid]&#39;
+accountId ="[id]" or accountId ="[parentid]" or account.parentid="[id]" or account.parentid="[parentid]"
 
 **Situation:** Your org has a custom object **Transaction** (API Name: Transaction\_\_c) which has a text field storing ID of multiple objects (like a polymorphic key). Field&#39;s api name is ParentId. You can users to see all transactions related to the account they are viewing
 
 **Solution:** Use DynamicRelatedList component to display records of **Transaction\_\_c** object (Important: Provide api name) and set Filter condition as
 
-parentId =&#39;[id]&#39;
+parentId ="[id]"
 
 **Situation:** Your users want to see only open opportunities as related list within an account view
 
 **Solution:** Use DynamicRelatedList component to display records of **Opportunity** object and set Filter condition as
 
-accountId =&#39;[id]&#39;and isclosed = false
+accountId ="[id]" and isclosed = false
 
 ![Render Component](https://github.com/CynoteckLabs/CTK-LightningComponentSupport/blob/main/CTKDynamicRelatedList/screenshot%20visual.png)
 
