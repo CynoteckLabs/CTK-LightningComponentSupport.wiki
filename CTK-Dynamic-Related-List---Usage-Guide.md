@@ -1,22 +1,22 @@
 # Table of Contents
 
-[1. Pre-Requisites](_new#pre-requisites)
+1. [Pre-Requisites](#pre-requisites)
 
-[2. Adding Component to a New Lightning App](_new#adding-component-to-a-new-lightning-app)
+2. [Adding Component to a New Lightning App](#adding-component-to-a-new-lightning-app)
 
-[3. Adding Component to Existing Lightning App](_new#adding-component-to-existing-lightning-app)
+3. [Adding Component to Existing Lightning App](#adding-component-to-existing-lightning-app)
 
-[4. Set Component Attributes](_new#set-component-attributes)
+4. [Set Component Attributes](#set-component-attributes)
 
-> [ * Example Configurations](_new#example-configurations)
+    * [Example Configurations](#example-configurations)
 
-> [ * Attributes](_new#attributes)
+    * [Attributes](#attributes)
 
-> [ * Sample Use Cases](_new#sample-use-cases)
+    * [Sample Use Cases](#sample-use-cases)
 
-> [ *  Advanced Usage](_new#advanced-usage)
+    * [Advanced Usage](#advanced-usage)
 
-[5. Considerations](_new#considerations)
+5. [Considerations](#considerations)
 
 # Usage Guide
 
@@ -39,7 +39,7 @@
 - Click **Next** button
 - Select Appropriate layout for the Page or User can clone the default layout, click **Finish** button. (You should now be in new Record Page just created within App Builder)
 - Now, search for **dynamicRelatedList** within right hand side component list and drag this component to desired place within the Page
-- Now click on our Component then you will see some attributes in right side of the Page in App builder (please refer below image). Please refer below [**Set Component Attributes**](_new#set-component-attributes) section for filling them with appropriate values.
+- Now click on our Component then you will see some attributes in right side of the Page in App builder (please refer below image). Please refer below [**Set Component Attributes**](#set-component-attributes) section for filling them with appropriate values.
 - Click **Save** button to save page
 - Click **Activate** button to activate page as needed
 
@@ -73,8 +73,7 @@ Component can be used with any standard or custom object using Lightning App Bui
 | Object Name | Yes | String | API name of object for which records are to be displayed | Contact |
 | Fieldset Name | Yes | String | API Name of Object&#39;s fieldset to display columns in related list | Org\_Contacts |
 | Action Field Name | No | String | API Name of field to be displayed as link to the record view | Name |
-| Filters | Yes | String | Filters in SOQL format to filter records
-**Note:** The any field of current record can be used as merge field for criteria (as shown ID field being merged)_ | accountid=&#39;[id]&#39; OR account.ParentId=&#39;[id]&#39; |
+| Filters | Yes | String | Filters in SOQL format to filter records  **Note:** The any field of current record can be used as merge field for criteria (as shown ID field being merged) | accountid="[id]" OR account.ParentId="[id]" |
 | Sort by | No | String | API Name of field to sort records | Email |
 | Sort Descending | No | Boolean | Set checked, if data to be sorted in descending order. Default value is false |
  |
@@ -110,15 +109,15 @@ accountId ="[id]" and isclosed = false
 
 ## Advanced Usage
 
-1. **Multi-Language Support:** We have 2 messages that are displayed on Component when &quot;No Data exists to display&quot; or&quot; Entered fieldset name is not correct or doesn&#39;t exists&quot;. Below are the labels that we have created: -
-  1. No Data Found
-  2. No Fieldset Found
-
-For Editing these test messages, go to Setup\&gt; Custom Labels. Edit any of the above-mentioned label and update &quot;Value&quot; field to desired text.
+1. **Multi-Language Support:** We have 2 messages that are displayed on Component when ***No Data exists to display*** or ***Entered fieldset name is not correct or doesn't exists***. Below are the labels that we have created: -
+    * No Data Found
+    * No Fieldset Found
+    
+    For Editing these test messages, go to ***Setup> Custom Labels***. Edit any of the above-mentioned label and update ***Value*** field to desired text.
 
 1. **Display Parent Record Field:** For displaying Parent record field in Component, follow below steps:
-  1. Create new formula field in Child Object
-  2. Add new field to fieldset that will be used
+    * Create new formula field in Child Object
+    * Add new field to fieldset that will be used
 
 # Considerations
 
