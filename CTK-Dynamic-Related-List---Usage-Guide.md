@@ -73,7 +73,7 @@ Component can be used with any standard or custom object using Lightning App Bui
 | Object Name | Yes | String | API name of object for which records are to be displayed | Contact |
 | Fieldset Name | Yes | String | API Name of Object&#39;s fieldset to display columns in related list | Org\_Contacts |
 | Action Field Name | No | String | API Name of field to be displayed as link to the record view | Name |
-| Filters | Yes | String | Filters in SOQL format to filter records  **Note:** The any field of current record can be used as merge field for criteria (as shown ID field being merged) | accountid="[id]" OR account.ParentId="[id]" |
+| Filters | Yes | String | Filters in SOQL format to filter records  **Note:** The any field of current record can be used as merge field for criteria (as shown ID field being merged) | accountid='[id]' OR account.ParentId='[id]' |
 | Sort by | No | String | API Name of field to sort records | Email |
 | Sort Descending | No | Boolean | Set checked, if data to be sorted in descending order. Default value is false |
  |
@@ -89,19 +89,19 @@ Component can be used with any standard or custom object using Lightning App Bui
 
 **Solution:** Use DynamicRelatedList component to display records of Opportunity and set Filter condition as
 
-accountId ="[id]" or accountId ="[parentid]" or account.parentid="[id]" or account.parentid="[parentid]"
+accountId ='[id]' or accountId ='[parentid]' or account.parentid='[id]' or account.parentid='[parentid]'
 
 **Situation:** Your org has a custom object **Transaction** (API Name: Transaction\_\_c) which has a text field storing ID of multiple objects (like a polymorphic key). Field&#39;s api name is ParentId. You can users to see all transactions related to the account they are viewing
 
 **Solution:** Use DynamicRelatedList component to display records of **Transaction\_\_c** object (Important: Provide api name) and set Filter condition as
 
-parentId ="[id]"
+parentId ='[id]'
 
 **Situation:** Your users want to see only open opportunities as related list within an account view
 
 **Solution:** Use DynamicRelatedList component to display records of **Opportunity** object and set Filter condition as
 
-accountId ="[id]" and isclosed = false
+accountId ='[id]' and isclosed = false
 
 ![Render Component](https://github.com/CynoteckLabs/CTK-LightningComponentSupport/blob/main/CTKDynamicRelatedList/screenshot%20visual.png)
 
