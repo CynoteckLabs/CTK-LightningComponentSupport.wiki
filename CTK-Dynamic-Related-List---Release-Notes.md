@@ -1,4 +1,4 @@
-# v 0.2
+# v 0.3.0
 ## Features
 * [View all link added to display all filtered records](https://github.com/CynoteckLabs/CTK-LightningComponentSupport/issues/6)
 * [Download Records as CSV file](https://github.com/CynoteckLabs/CTK-LightningComponentSupport/issues/9)
